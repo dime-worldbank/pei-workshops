@@ -53,6 +53,7 @@ const DAYS = [
 /* Links to add when available. Keys are session numbers, e.g. SLIDES[3] = "https://...". */
 const SLIDES = {
   6: "https://worldbankgroup-my.sharepoint.com/:p:/g/personal/blerva_worldbankgroup_org/IQBgodnWXV5UT6K9a9h8kSdrAVXztvz6HpeIl2uhZ7TA9QI?e=gHBzS1",
+  9: "https://worldbankgroup-my.sharepoint.com/:p:/g/personal/blerva_worldbankgroup_org/IQBfw2ifuZeBSqEDZxhSGCpLAZLryytOuMYnzIV7Ew8SwCI?e=TBJdWk",
   12: "https://worldbankgroup-my.sharepoint.com/:p:/g/personal/blerva_worldbankgroup_org/IQDruKkNqOgOSbAuVtBYNjHFAcYMAVL55HsNbvUJwbdYKrg?e=Na7P9z",
   13: "https://worldbankgroup-my.sharepoint.com/:p:/g/personal/blerva_worldbankgroup_org/IQBTqHiOX_8zRbEIbAfFDUCLAfj3Avx9JbWzkRBMtzS8O_k?e=PjLWqf"
 };
