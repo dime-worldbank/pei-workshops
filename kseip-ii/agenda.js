@@ -3,7 +3,7 @@
 
 const DAYS = [
   { n: 1, date: "Monday 7 December", short: "Mon 7 Dec",
-    theme: "Setting the context for a shared learning partnership, grounding it in evidence",
+    theme: "Setting the context for a shared learning partnership, grounded in evidence, and agreeing what Phase 1 can answer",
     rows: [
       { time: "08:30-09:00", title: "Registration and arrival", pause: true },
       { num: 1, time: "09:00-09:20", title: "Welcome, introductions and workshop roadmap", content: "Opening remarks. Participant introductions. Review of workshop's objectives and structure.", who: "WB Task Team", out: "Shared expectations and confirmation of workshop outputs" },
@@ -17,7 +17,7 @@ const DAYS = [
       { num: 6, time: "15:00-16:00", title: "The two-phase approach: what Phase 1 can and cannot answer", content: "Overview of 2-phase approach. Objectives and research questions of the process evaluation.", who: "WB DECDI", out: "Shared understanding of the Phase 1 purpose and boundaries, and how this phase will inform and connect with the MEL Framework and the Phase 2 impact evaluation" }
     ] },
   { n: 2, date: "Tuesday 8 December", short: "Tue 8 Dec",
-    theme: "Establishing the implementation context and measuring implementation quality",
+    theme: "Understanding how to measure implementation quality and setting our learning priorities",
     rows: [
       { time: "09:00-09:15", title: "Recap and preview", content: "Day 1 learning", who: "Participant rapporteurs", recap: true },
       { num: 7, time: "09:15-10:45", title: "Measuring implementation quality for economic inclusion programs", content: "PEI's common measurement framework on implementation quality, results from other economic inclusion programs, and differences between program delivery and participant-reported experience.", who: "WB DECDI", out: "Prioritized menu of implementation-quality dimensions relevant to KSEIP-II" },
@@ -27,7 +27,7 @@ const DAYS = [
       { num: 9, time: "13:30-15:00", title: "Applied exercise: Phase 1 questions. What do we want to learn?", content: "Parallel facilitated groups for DSD, NDMA, NSSF and, if useful, a cross-cutting partner group. Groups first reflect on what they want to learn from KSEIP-II to complement what was learned from KSEIP-I.", who: "Groups", out: "Initial list of learning priorities, a gap analysis of what the process evaluation should answer beyond routine monitoring, and agency-specific priority-question matrices", kind: "Group work" }
     ] },
   { n: 3, date: "Wednesday 9 December", short: "Wed 9 Dec",
-    theme: "Designing a credible, feasible data strategy",
+    theme: "Matching learning priorities with measures and data sources",
     rows: [
       { time: "09:00-09:15", title: "Recap and preview", content: "Day 2 learning", who: "Participant rapporteurs", recap: true },
       { num: 10, time: "09:15-10:45", title: "Applied exercise: Data sources and methods for the key evaluation questions", content: "Return to the Phase 1 questions agreed on Day 2 and, using a standard matrix, map for each question: measure, source, owner, frequency, population and geography, availability, access, quality risk, gap.", who: "Groups", out: "Initial Phase 1 data map and list of data-access and evidence-review actions", kind: "Group work" },
