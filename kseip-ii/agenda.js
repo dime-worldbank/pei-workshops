@@ -62,3 +62,48 @@ const SLIDES = {
 const MATERIALS = {};
 /* End-of-day checklists, keyed by day number. Each one is printed and handed out at the start of the next day. */
 const CHECKLISTS = {};
+/* Checklist items shown on each day's page, keyed by day number.
+   A day with no entry here falls back to its session outputs. */
+const CHECK_ITEMS = {
+  1: [
+    "Workshop outputs confirmed.",
+    "Government priorities for the learning agenda stated, and why it matters for KSEIP-II.",
+    "Validated MEL framework presented, with each agency's priorities written down.",
+    "Feedback on the evidence brief collected. Short list of KSEIP-I lessons and open issues agreed.",
+    "Phase 1 purpose, boundaries and timeline clear, including how Phase 1 links to the MEL framework and Phase 2. First list of possible Phase 1 questions explored."
+  ],
+  2: [
+    "Implementation-quality dimensions relevant to KSEIP-II prioritized.",
+    "Inventory of ESR, CD-MIS, HSNP MIS and NSSF Haba Haba MIS completed: what data each holds, how often it is updated, who owns it, and how it can be accessed.",
+    "Location codes (county down to village) and household codes compared across systems, and the need for one common coding system agreed.",
+    "Holder of the beneficiary contact information identified, including what the payment service provider keeps.",
+    "Learning priorities listed for each agency, with a first view of what the process evaluation should answer beyond routine monitoring.",
+    "Priority question list drafted by each agency."
+  ],
+  3: [
+    "Phase 1 data map drafted for each priority question: measure, source, owner, frequency, coverage, access and quality risks.",
+    "Gaps in current data collection forms noted, with a list of fields to propose.",
+    "Data access needs listed for each source, including regular access to raw data through a secure, encrypted channel.",
+    "Shortlist of key Phase 1 questions agreed across agencies, with the data sources and methods to answer each one.",
+    "Main open issues to carry into the workplan listed.",
+    "Dashboard options that agencies can realistically build or specify reviewed.",
+    "Draft dashboard specification and wireframe prepared for a list of priority questions."
+  ],
+  4: [
+    "Data collection principles, ethics and data protection reviewed.",
+    "Data sharing agreement scoped: what it covers, which parties sign (including the payment service provider), and who signs for each.",
+    "Regular access to raw data from each agency and the payment service provider agreed, through an encrypted channel.",
+    "Common coding system for locations and households agreed, with the agency responsible for maintaining it.",
+    "Payment service provider's role in maintaining the beneficiary contact database agreed.",
+    "Complementarity map and preliminary division of labor among partners agreed.",
+    { text: "Focal person named for each of these:", sub: [
+      "feedback on data quality, and fixing issues",
+      "agreeing and adding new fields in data collection forms",
+      "notifying when field staff change and need retraining",
+      "notifying serious implementation problems (for example payment failures) and data security breaches"
+    ] },
+    "Draft Phase 1 workplan agreed, with the learning agenda timeline, milestones, owners and deadlines.",
+    "Technical Working Group meetings set (monthly or every two months), with implementation and data collection updates as standing items.",
+    "Next steps, owners and deadlines confirmed, including drafting the concept note."
+  ]
+};

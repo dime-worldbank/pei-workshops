@@ -52,7 +52,11 @@ function renderDay(d) {
       <thead><tr><th>#</th><th>Time</th><th>Session</th><th>Presenter(s)</th><th>Slides</th><th>Materials</th></tr></thead>
       <tbody>${rows}</tbody></table></div>
     <div class="panel leave checklist"><h3>Day ${d.n} checklist</h3>
-      <ul>${outs.map(r => `<li><span class="box" aria-hidden="true"></span><span><b>${r.num}</b> ${esc(r.out)}</span></li>`).join("")}</ul>
+      <ul>${(CHECK_ITEMS[d.n]
+        ? CHECK_ITEMS[d.n].map(t => typeof t === "string"
+            ? `<li><span class="box" aria-hidden="true"></span><span>${esc(t)}</span></li>`
+            : `<li><span class="box" aria-hidden="true"></span><span>${esc(t.text)}<ul class="sub">${t.sub.map(s => `<li>${esc(s)}</li>`).join("")}</ul></span></li>`)
+        : outs.map(r => `<li><span class="box" aria-hidden="true"></span><span><b>${r.num}</b> ${esc(r.out)}</span></li>`)).join("")}</ul>
       <p class="print">${linkOr(CHECKLISTS[d.n], `Printable Day ${d.n} checklist`)}</p>
     </div>
     <div class="pager">
