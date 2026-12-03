@@ -56,12 +56,14 @@ const SLIDES = {
   6: "https://worldbankgroup-my.sharepoint.com/:p:/g/personal/blerva_worldbankgroup_org/IQBgodnWXV5UT6K9a9h8kSdrAVXztvz6HpeIl2uhZ7TA9QI?e=gHBzS1",
   7: "https://worldbankgroup-my.sharepoint.com/:p:/g/personal/blerva_worldbankgroup_org/IQCSs8x6JjSfSZhr465h7xMrASafwgdUsJeAd6g4PSz1W3w?e=eclT3w",
   9: "https://worldbankgroup-my.sharepoint.com/:p:/g/personal/blerva_worldbankgroup_org/IQBfw2ifuZeBSqEDZxhSGCpLAZLryytOuMYnzIV7Ew8SwCI?e=TBJdWk",
+  10: "https://worldbankgroup-my.sharepoint.com/:p:/g/personal/blerva_worldbankgroup_org/IQADz7WvkGwdQ4rqoTEqXq2hAeGU4Vm8dY3SuriaWpYsfoE?e=abgWn2",
   12: "https://worldbankgroup-my.sharepoint.com/:p:/g/personal/blerva_worldbankgroup_org/IQDruKkNqOgOSbAuVtBYNjHFAcYMAVL55HsNbvUJwbdYKrg?e=Na7P9z",
   13: "https://worldbankgroup-my.sharepoint.com/:p:/g/personal/blerva_worldbankgroup_org/IQBTqHiOX_8zRbEIbAfFDUCLAfj3Avx9JbWzkRBMtzS8O_k?e=PjLWqf"
 };
 const MATERIALS = {};
 /* End-of-day checklists, keyed by day number. Each one is printed and handed out at the start of the next day. */
-const CHECKLISTS = {};
+const CHECKLIST_DOC = "https://worldbankgroup-my.sharepoint.com/:w:/g/personal/blerva_worldbankgroup_org/IQBrGXL0SfQCSYbNEHadqLDMAXXimMk2EFqdby4-ypxH1Wc?e=i8DKYw";
+const CHECKLISTS = { 1: CHECKLIST_DOC, 2: CHECKLIST_DOC, 3: CHECKLIST_DOC, 4: CHECKLIST_DOC };
 /* Checklist items shown on each day's page, keyed by day number.
    A day with no entry here falls back to its session outputs. */
 const CHECK_ITEMS = {
