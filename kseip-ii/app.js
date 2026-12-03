@@ -52,9 +52,6 @@ function renderDay(d) {
       <thead><tr><th>#</th><th>Time</th><th>Session</th><th>Presenter(s)</th><th>Slides</th><th>Materials</th></tr></thead>
       <tbody>${rows}</tbody></table></div>
     <div class="panel leave checklist"><h3>Day ${d.n} checklist</h3>
-      <p class="note">${d.n < DAYS.length
-        ? `Printed and handed out at the start of Day ${d.n + 1}, during the recap, to check what we achieved.`
-        : "To check what we achieved on the last day."}</p>
       <ul>${outs.map(r => `<li><span class="box" aria-hidden="true"></span><span><b>${r.num}</b> ${esc(r.out)}</span></li>`).join("")}</ul>
       <p class="print">${linkOr(CHECKLISTS[d.n], `Printable Day ${d.n} checklist`)}</p>
     </div>

@@ -22,7 +22,7 @@ const DAYS = [
       { time: "09:00-09:15", title: "Recap and preview", content: "Day 1 learning", who: "Participant rapporteurs", recap: true },
       { num: 7, time: "09:15-10:45", title: "Measuring implementation quality for economic inclusion programs", content: "PEI's common measurement framework on implementation quality, results from other economic inclusion programs, and differences between program delivery and participant-reported experience.", who: "WB DECDI", out: "Prioritized menu of implementation-quality dimensions relevant to KSEIP-II" },
       { time: "10:45-11:00", title: "Health break", pause: true },
-      { num: 8, time: "11:00-12:30", title: "MEL systems and data landscape: what exists today", content: "Government teams present available systems (ESR, CD-MIS, HSNP-MIS and NSSF's system) including dashboards, datasets, key indicators, frequency, unit of observation, access constraints and planned upgrades, linked to the MEL framework.", who: "DSD, NDMA and/or NSSF", out: "Shared inventory of relevant systems, data, tools and ongoing activities, and a first view of where the MEL system can be used or strengthened for Phase 1" },
+      { num: 8, time: "11:00-12:30", title: "MEL systems and data landscape: what exists today", content: "Government teams present available systems (ESR, CDMIS, HSNP MIS and NSSF Haba Haba MIS) including dashboards, datasets, key indicators, frequency, unit of observation, access constraints and planned upgrades, linked to the MEL framework.", who: "DSD, NDMA and/or NSSF", out: "Shared inventory of relevant systems, data, tools and ongoing activities, and a first view of where the MEL system can be used or strengthened for Phase 1" },
       { time: "12:30-13:30", title: "Lunch", pause: true },
       { num: 9, time: "13:30-15:00", title: "Applied exercise: Phase 1 questions. What do we want to learn?", content: "Parallel facilitated groups for DSD, NDMA, NSSF and, if useful, a cross-cutting partner group. Groups first reflect on what they want to learn from KSEIP-II to complement what was learned from KSEIP-I.", who: "Groups", out: "Initial list of learning priorities, a gap analysis of what the process evaluation should answer beyond routine monitoring, and agency-specific priority-question matrices", kind: "Group work" }
     ] },
@@ -52,7 +52,9 @@ const DAYS = [
 
 /* Links to add when available. Keys are session numbers, e.g. SLIDES[3] = "https://...". */
 const SLIDES = {
+  3: "https://worldbankgroup-my.sharepoint.com/:p:/g/personal/blerva_worldbankgroup_org/IQAEWFJRucHQTLKOHkksItwOAd8xz2qx5gR1NkI1z9loqaE?e=FoOaQE",
   6: "https://worldbankgroup-my.sharepoint.com/:p:/g/personal/blerva_worldbankgroup_org/IQBgodnWXV5UT6K9a9h8kSdrAVXztvz6HpeIl2uhZ7TA9QI?e=gHBzS1",
+  7: "https://worldbankgroup-my.sharepoint.com/:p:/g/personal/blerva_worldbankgroup_org/IQCSs8x6JjSfSZhr465h7xMrASafwgdUsJeAd6g4PSz1W3w?e=eclT3w",
   9: "https://worldbankgroup-my.sharepoint.com/:p:/g/personal/blerva_worldbankgroup_org/IQBfw2ifuZeBSqEDZxhSGCpLAZLryytOuMYnzIV7Ew8SwCI?e=TBJdWk",
   12: "https://worldbankgroup-my.sharepoint.com/:p:/g/personal/blerva_worldbankgroup_org/IQDruKkNqOgOSbAuVtBYNjHFAcYMAVL55HsNbvUJwbdYKrg?e=Na7P9z",
   13: "https://worldbankgroup-my.sharepoint.com/:p:/g/personal/blerva_worldbankgroup_org/IQBTqHiOX_8zRbEIbAfFDUCLAfj3Avx9JbWzkRBMtzS8O_k?e=PjLWqf"
