@@ -14,7 +14,7 @@ const linkOr = (url, label) => url
   : '<span class="pending">Link to add</span>';
 
 function slidesCell(r) {
-  if (r.pause || r.recap) return "";
+  if (r.pause || r.recap || !r.num) return "";
   if (r.nodeck) return '<span class="pending">No deck yet</span>';
   return linkOr(SLIDES[r.num], "Slides");
 }
@@ -27,6 +27,7 @@ function materialsCell(r, d) {
       ? `<a href="${esc(CHECKLISTS[prev])}" target="_blank" rel="noopener">Day ${prev} checklist</a>`
       : `<span class="pending">Day ${prev} checklist</span>`;
   }
+  if (!r.num) return "";
   return linkOr(MATERIALS[r.num], "Materials");
 }
 
