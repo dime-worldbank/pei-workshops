@@ -14,13 +14,13 @@ const DAYS = [
       { time: "12:10-13:10", title: "Lunch", pause: true },
       { num: 5, time: "13:10-14:40", title: "What has KSEIP-I taught us? Lessons from previous impact evaluations and operational research", content: "Lessons from KSEIP-I evidence: what was studied, what was learned, how evidence was used and what remains unanswered.", who: "WB Task Team", out: "Feedback to validate evidence brief, and a short list of KSEIP-I lessons that should shape Phase 1 questions, with open issues needing further investigation" },
       { time: "14:40-15:00", title: "Health break", pause: true },
-      { num: 6, time: "15:00-16:00", title: "The two-phase approach: what Phase 1 can and cannot answer", content: "Overview of 2-phase approach. Objectives and research questions of the process evaluation.", who: "WB DECDI", out: "Shared understanding of the Phase 1 purpose and boundaries, and how this phase will inform and connect with the MEL Framework and the Phase 2 impact evaluation" }
+      { num: 6, time: "15:00-16:00", title: "Measuring implementation quality for economic inclusion programs", content: "PEI's common measurement framework on implementation quality, results from other economic inclusion programs, and differences between program delivery and participant-reported experience.", who: "WB DECDI", out: "Prioritized menu of implementation-quality dimensions relevant to KSEIP-II" }
     ] },
   { n: 2, date: "Tuesday 8 December", short: "Tue 8 Dec",
     theme: "Understanding how to measure implementation quality and setting our learning priorities",
     rows: [
       { time: "09:00-09:15", title: "Recap and preview", content: "Day 1 learning", who: "Participant rapporteurs", recap: true },
-      { num: 7, time: "09:15-10:45", title: "Measuring implementation quality for economic inclusion programs", content: "PEI's common measurement framework on implementation quality, results from other economic inclusion programs, and differences between program delivery and participant-reported experience.", who: "WB DECDI", out: "Prioritized menu of implementation-quality dimensions relevant to KSEIP-II" },
+      { num: 7, time: "09:15-10:45", title: "The two-phase approach: what Phase 1 can and cannot answer", content: "Overview of 2-phase approach. Objectives and research questions of the process evaluation.", who: "WB DECDI", out: "Shared understanding of the Phase 1 purpose and boundaries, and how this phase will inform and connect with the MEL Framework and the Phase 2 impact evaluation" },
       { time: "10:45-11:00", title: "Health break", pause: true },
       { num: 8, time: "11:00-12:30", title: "MEL systems and data landscape: what exists today", content: "Government teams present available systems (ESR, CDMIS, HSNP MIS and NSSF Haba Haba MIS) including dashboards, datasets, key indicators, frequency, unit of observation, access constraints and planned upgrades, linked to the MEL framework.", who: "DSD, NDMA and/or NSSF", out: "Shared inventory of relevant systems, data, tools and ongoing activities, and a first view of where the MEL system can be used or strengthened for Phase 1" },
       { time: "12:30-13:30", title: "Lunch", pause: true },
@@ -56,8 +56,8 @@ const DAYS = [
 /* Links to add when available. Keys are session numbers, e.g. SLIDES[3] = "https://...". */
 const SLIDES = {
   3: "https://worldbankgroup-my.sharepoint.com/:p:/g/personal/blerva_worldbankgroup_org/IQAEWFJRucHQTLKOHkksItwOAd8xz2qx5gR1NkI1z9loqaE?e=FoOaQE",
-  6: "https://worldbankgroup-my.sharepoint.com/:p:/g/personal/blerva_worldbankgroup_org/IQBgodnWXV5UT6K9a9h8kSdrAVXztvz6HpeIl2uhZ7TA9QI?e=gHBzS1",
-  7: "https://worldbankgroup-my.sharepoint.com/:p:/g/personal/blerva_worldbankgroup_org/IQCSs8x6JjSfSZhr465h7xMrASafwgdUsJeAd6g4PSz1W3w?e=eclT3w",
+  6: "https://worldbankgroup-my.sharepoint.com/:p:/g/personal/blerva_worldbankgroup_org/IQCSs8x6JjSfSZhr465h7xMrASafwgdUsJeAd6g4PSz1W3w?e=eclT3w",
+  7: "https://worldbankgroup-my.sharepoint.com/:p:/g/personal/blerva_worldbankgroup_org/IQBgodnWXV5UT6K9a9h8kSdrAVXztvz6HpeIl2uhZ7TA9QI?e=gHBzS1",
   9: "https://worldbankgroup-my.sharepoint.com/:p:/g/personal/blerva_worldbankgroup_org/IQBfw2ifuZeBSqEDZxhSGCpLAZLryytOuMYnzIV7Ew8SwCI?e=TBJdWk",
   10: "https://worldbankgroup-my.sharepoint.com/:p:/g/personal/blerva_worldbankgroup_org/IQADz7WvkGwdQ4rqoTEqXq2hAeGU4Vm8dY3SuriaWpYsfoE?e=abgWn2",
   12: "https://worldbankgroup-my.sharepoint.com/:p:/g/personal/blerva_worldbankgroup_org/IQDruKkNqOgOSbAuVtBYNjHFAcYMAVL55HsNbvUJwbdYKrg?e=Na7P9z",
@@ -72,13 +72,12 @@ const CHECKLISTS = { 1: CHECKLIST_DOC, 2: CHECKLIST_DOC, 3: CHECKLIST_DOC, 4: CH
 const CHECK_ITEMS = {
   1: [
     "Workshop outputs confirmed.",
-    "Government priorities for the learning agenda stated, and why it matters for KSEIP-II.",
     "Validated MEL framework presented, with each agency's priorities written down.",
-    "Feedback on the evidence brief collected. Short list of KSEIP-I lessons and open issues agreed.",
-    "Phase 1 purpose, boundaries and timeline clear, including how Phase 1 links to the MEL framework and Phase 2. First list of possible Phase 1 questions explored."
+    "Short list of KSEIP-I lessons agreed.",
+    "Implementation-quality dimensions relevant to the EIP under KSEIP-II prioritized."
   ],
   2: [
-    "Implementation-quality dimensions relevant to KSEIP-II prioritized.",
+    "Phase 1 purpose, boundaries and timeline clear, including how Phase 1 links to the MEL framework and Phase 2. First list of possible Phase 1 questions explored.",
     "Inventory of ESR, CD-MIS, HSNP MIS and NSSF Haba Haba MIS completed: what data each holds, how often it is updated, who owns it, and how it can be accessed.",
     "Location codes (county down to village) and household codes compared across systems, and the need for one common coding system agreed.",
     "Holder of the beneficiary contact information identified, including what the payment service provider keeps.",
@@ -88,7 +87,7 @@ const CHECK_ITEMS = {
   3: [
     "Phase 1 data map drafted for each priority question: measure, source, owner, frequency, coverage, access and quality risks.",
     "Gaps in current data collection forms noted, with a list of fields to propose.",
-    "Data access needs listed for each source, including regular access to raw data through a secure, encrypted channel.",
+    "Data access needs listed for each source.",
     "Shortlist of key Phase 1 questions agreed across agencies, with the data sources and methods to answer each one.",
     "Main open issues to carry into the workplan listed.",
     "Dashboard options that agencies can realistically build or specify reviewed.",
@@ -97,7 +96,7 @@ const CHECK_ITEMS = {
   4: [
     "Data collection principles, ethics and data protection reviewed.",
     "Data sharing agreement scoped: what it covers, which parties sign (including the payment service provider), and who signs for each.",
-    "Regular access to raw data from each agency and the payment service provider agreed, through an encrypted channel.",
+    "Regular access to raw data from each agency and the payment service provider agreed.",
     "Common coding system for locations and households agreed, with the agency responsible for maintaining it.",
     "Payment service provider's role in maintaining the beneficiary contact database agreed.",
     "Complementarity map and preliminary division of labor among partners agreed.",
