@@ -28,7 +28,7 @@ layout: null
 <main><div class="wrap">
   <div class="list">
     <a href="kseip-ii/">
-      <div class="n">KSEIP-II Phase 1 Process Evaluation Co-Design and Launch Workshop</div>
+      <div class="n">EIP under KSEIP-II: Phase 1 Process Evaluation Co-Design and Launch Workshop</div>
       <div class="w">Nairobi, Kenya. 7 to 10 December 2026</div>
     </a>
   </div>

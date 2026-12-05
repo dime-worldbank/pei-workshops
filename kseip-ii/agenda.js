@@ -1,4 +1,4 @@
-/* KSEIP-II Phase 1 workshop: agenda content and links.
+/* EIP (KSEIP-II) Phase 1 workshop: agenda content and links.
    Edit this file to change times, sessions, or to add links to slides, materials and checklists. */
 
 const DAYS = [
@@ -7,14 +7,14 @@ const DAYS = [
     rows: [
       { time: "08:30-09:00", title: "Registration and arrival", pause: true },
       { num: 1, time: "09:00-09:20", title: "Welcome, introductions and workshop roadmap", content: "Opening remarks. Participant introductions. Review of workshop's objectives and structure.", who: "WB Task Team", out: "Shared expectations and confirmation of workshop outputs" },
-      { num: 2, time: "09:20-09:40", title: "Introductory presentation", content: "Opening remarks from the Government of Kenya. Basics of KSEIP-II (objective, components, timelines).", who: "Dr. Lynett", out: "Shared understanding of the importance of the evaluation agenda and why it matters for KSEIP-II", nodeck: true },
+      { num: 2, time: "09:20-09:40", title: "Introductory presentation", content: "Opening remarks from the Government of Kenya. Basics of the EIP under KSEIP-II (objective, components, timelines).", who: "Dr. Lynett", out: "Shared understanding of the importance of the evaluation agenda and why it matters for the EIP under KSEIP-II", nodeck: true },
       { num: 3, time: "09:40-10:25", title: "LEADS: using data, research and tools to learn, adapt and scale", content: "LEADS approach, and how DECDI has worked on similar engagements. Wider economic-inclusion and graduation evidence, focused on implications for implementation.", who: "WB DECDI", out: "Shared principles for an adaptive, decision-oriented learning collaboration" },
       { time: "10:25-10:40", title: "Health break", pause: true },
       { num: 4, time: "10:40-12:10", title: "The MEL of the EIP under KSEIP-II: results framework and MEL plan", content: "Presentation of the validated MEL framework, focused on the results framework and the MEL plan, with a concise summary of agreements and outstanding issues from the validation workshop.", who: "DSD, NDMA and/or NSSF", out: "Common understanding of the validated MEL framework, the implementation context and agency priorities" },
       { time: "12:10-13:10", title: "Lunch", pause: true },
-      { num: 5, time: "13:10-14:40", title: "What has KSEIP-I taught us? Lessons from previous impact evaluations and operational research", content: "Lessons from KSEIP-I evidence: what was studied, what was learned, how evidence was used and what remains unanswered.", who: "WB Task Team", out: "Feedback to validate evidence brief, and a short list of KSEIP-I lessons that should shape Phase 1 questions, with open issues needing further investigation" },
+      { num: 5, time: "13:10-14:40", title: "What has the EIP under KSEIP-I taught us? Lessons from previous impact evaluations and operational research", content: "Lessons from the evidence on the EIP under KSEIP-I: what was studied, what was learned, how evidence was used and what remains unanswered.", who: "WB Task Team", out: "Feedback to validate evidence brief, and a short list of lessons from the EIP under KSEIP-I that should shape Phase 1 questions, with open issues needing further investigation" },
       { time: "14:40-15:00", title: "Health break", pause: true },
-      { num: 6, time: "15:00-16:00", title: "Measuring implementation quality for economic inclusion programs", content: "PEI's common measurement framework on implementation quality, results from other economic inclusion programs, and differences between program delivery and participant-reported experience.", who: "WB DECDI", out: "Prioritized menu of implementation-quality dimensions relevant to KSEIP-II" }
+      { num: 6, time: "15:00-16:00", title: "Measuring implementation quality for economic inclusion programs", content: "PEI's common measurement framework on implementation quality, results from other economic inclusion programs, and differences between program delivery and participant-reported experience.", who: "WB DECDI", out: "Prioritized menu of implementation-quality dimensions relevant to the EIP under KSEIP-II" }
     ] },
   { n: 2, date: "Tuesday 8 December", short: "Tue 8 Dec",
     theme: "Understanding how to measure implementation quality and setting our learning priorities",
@@ -25,7 +25,7 @@ const DAYS = [
       { num: 8, time: "11:00-12:30", title: "MEL systems and data landscape: what exists today", content: "Government teams present available systems (ESR, CDMIS, HSNP MIS and NSSF Haba Haba MIS) including dashboards, datasets, key indicators, frequency, unit of observation, access constraints and planned upgrades, linked to the MEL framework.", who: "DSD, NDMA and/or NSSF", out: "Shared inventory of relevant systems, data, tools and ongoing activities, and a first view of where the MEL system can be used or strengthened for Phase 1" },
       { time: "12:30-13:30", title: "Lunch", pause: true },
       { time: "13:30-14:30", title: "MEL implementation readiness: what it will take to operationalize the MEL framework", content: "Continuation of Session 8. Building on the systems inventory, discussion of what it will take to put the MEL framework into practice.", who: "DSD, NDMA and/or NSSF", out: "Shared view of what it will take to operationalize the MEL framework, and the main gaps to address" },
-      { num: 9, time: "14:30-16:00", title: "Applied exercise: Phase 1 questions. What do we want to learn?", content: "Parallel facilitated groups for DSD, NDMA, NSSF and, if useful, a cross-cutting partner group. Groups first reflect on what they want to learn from KSEIP-II to complement what was learned from KSEIP-I.", who: "Groups", out: "Initial list of learning priorities, a gap analysis of what the process evaluation should answer beyond routine monitoring, and agency-specific priority-question matrices", kind: "Group work" }
+      { num: 9, time: "14:30-16:00", title: "Applied exercise: Phase 1 questions. What do we want to learn?", content: "Parallel facilitated groups for DSD, NDMA, NSSF and, if useful, a cross-cutting partner group. Groups first reflect on what they want to learn from the EIP under KSEIP-II to complement what was learned from the EIP under KSEIP-I.", who: "Groups", out: "Initial list of learning priorities, a gap analysis of what the process evaluation should answer beyond routine monitoring, and agency-specific priority-question matrices", kind: "Group work" }
     ] },
   { n: 3, date: "Wednesday 9 December", short: "Wed 9 Dec",
     theme: "Matching learning priorities with measures and data sources",
@@ -76,7 +76,7 @@ const CHECK_ITEMS = {
   1: [
     "Workshop outputs confirmed.",
     "Validated MEL framework presented, with each agency's priorities written down.",
-    "Short list of KSEIP-I lessons agreed.",
+    "Short list of lessons from the EIP under KSEIP-I agreed.",
     "Implementation-quality dimensions relevant to the EIP under KSEIP-II prioritized."
   ],
   2: [

@@ -86,7 +86,7 @@ function route() {
   const day = DAYS.find(d => "day-" + d.n === id);
   renderNav(day ? id : "overview");
   document.getElementById("view").innerHTML = day ? renderDay(day) : renderOverview();
-  document.title = day ? `Day ${day.n} | KSEIP-II Phase 1 Workshop` : "KSEIP-II Phase 1 Workshop";
+  document.title = day ? `Day ${day.n} | EIP (KSEIP-II) Phase 1 Workshop` : "EIP (KSEIP-II) Phase 1 Workshop";
 }
 window.addEventListener("hashchange", () => { route(); window.scrollTo(0, 0); });
 route();
