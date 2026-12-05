@@ -56,6 +56,7 @@ const DAYS = [
 /* Links to add when available. Keys are session numbers, e.g. SLIDES[3] = "https://...". */
 const SLIDES = {
   3: "https://worldbankgroup-my.sharepoint.com/:p:/g/personal/blerva_worldbankgroup_org/IQAEWFJRucHQTLKOHkksItwOAd8xz2qx5gR1NkI1z9loqaE?e=FoOaQE",
+  5: "https://worldbankgroup-my.sharepoint.com/:p:/r/personal/iarevalosanchez_worldbank_org/Documents/Documents/0%20KENYA%20KSEIP/KSEIP%202/EIP2/MEL%20EIP2/Evaluation%20%26%20Learning%20Agenda/Workshop%2026%2012%207-10/Workshop_S5%20Evidence%20brief%20validation.pptx?d=w76561f0decf94e1f8e1a183668c659dd&csf=1&web=1&e=9RCkrE",
   6: "https://worldbankgroup-my.sharepoint.com/:p:/g/personal/blerva_worldbankgroup_org/IQCSs8x6JjSfSZhr465h7xMrASafwgdUsJeAd6g4PSz1W3w?e=eclT3w",
   7: "https://worldbankgroup-my.sharepoint.com/:p:/g/personal/blerva_worldbankgroup_org/IQBgodnWXV5UT6K9a9h8kSdrAVXztvz6HpeIl2uhZ7TA9QI?e=gHBzS1",
   9: "https://worldbankgroup-my.sharepoint.com/:p:/g/personal/blerva_worldbankgroup_org/IQBfw2ifuZeBSqEDZxhSGCpLAZLryytOuMYnzIV7Ew8SwCI?e=TBJdWk",
