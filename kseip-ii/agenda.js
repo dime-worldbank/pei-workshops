@@ -82,7 +82,7 @@ const CHECK_ITEMS = {
   ],
   2: [
     "Phase 1 purpose, boundaries and timeline clear, including how Phase 1 links to the MEL framework and Phase 2. First list of possible Phase 1 questions explored.",
-    "Inventory of ESR, CD-MIS, HSNP MIS and NSSF Haba Haba MIS completed: what data each holds, how often it is updated, who owns it, and how it can be accessed.",
+    "Inventory of ESR, CDMIS, HSNP MIS and NSSF Haba Haba MIS completed: what data each holds, how often it is updated, who owns it, and how it can be accessed.",
     "Location codes (county down to village) and household codes compared across systems, and the need for one common coding system agreed.",
     "Holder of the beneficiary contact information identified, including what the payment service provider keeps.",
     "Learning priorities listed for each agency, with a first view of what the process evaluation should answer beyond routine monitoring.",
