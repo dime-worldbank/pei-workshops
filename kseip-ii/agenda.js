@@ -31,7 +31,7 @@ const DAYS = [
     theme: "Matching learning priorities with measures and data sources",
     rows: [
       { time: "09:00-09:15", title: "Recap and preview", content: "Day 2 learning", who: "Participant rapporteurs", recap: true },
-      { num: 10, time: "09:15-10:45", title: "Applied exercise: Data sources and methods for the key evaluation questions", content: "Return to the Phase 1 questions agreed on Day 2 and, using a standard matrix, map for each question: measure, source, owner, frequency, population and geography, availability, access, quality risk, gap.", who: "Groups", out: "Initial Phase 1 data map and list of data-access and evidence-review actions", kind: "Group work" },
+      { num: 10, time: "09:15-10:45", title: "Applied exercise: Data sources and methods for the key evaluation questions", content: "Return to the Phase 1 questions agreed on Day 2 and, using a standard matrix, map for each question: outcome, indicator, method, data source, owner and access, plus quality risks and gaps if time allows.", who: "Groups", out: "Initial Phase 1 data map and list of data-access and evidence-review actions", kind: "Group work" },
       { time: "10:45-11:00", title: "Health break", pause: true },
       { num: 11, time: "11:00-12:30", title: "Plenary: Matching Phase 1 questions with data and methods", content: "Groups present their Phase 1 questions from Day 2 alongside the data map from the morning session. The room then compares across groups and agrees a common set of Phase 1 questions, with the data and methods to answer each one.", who: "Room discussion", out: "Agreed way forward for the whole project and for each agency: a shortlist of key evaluation questions, the data sources and methods to answer them, and the main open issues to carry into the workplan", kind: "Plenary" },
       { time: "12:30-13:30", title: "Lunch", pause: true },
@@ -55,17 +55,17 @@ const DAYS = [
 
 /* Links to add when available. Keys are session numbers, e.g. SLIDES[3] = "https://...". */
 const SLIDES = {
-  3: "https://worldbankgroup-my.sharepoint.com/:p:/g/personal/blerva_worldbankgroup_org/IQAEWFJRucHQTLKOHkksItwOAd8xz2qx5gR1NkI1z9loqaE?e=FoOaQE",
+  3: "slides/S03_LEADS.pdf",
   5: "https://worldbankgroup-my.sharepoint.com/:p:/r/personal/iarevalosanchez_worldbank_org/Documents/Documents/0%20KENYA%20KSEIP/KSEIP%202/EIP2/MEL%20EIP2/Evaluation%20%26%20Learning%20Agenda/Workshop%2026%2012%207-10/Workshop_S5%20Evidence%20brief%20validation.pptx?d=w76561f0decf94e1f8e1a183668c659dd&csf=1&web=1&e=9RCkrE",
-  6: "https://worldbankgroup-my.sharepoint.com/:p:/g/personal/blerva_worldbankgroup_org/IQCSs8x6JjSfSZhr465h7xMrASafwgdUsJeAd6g4PSz1W3w?e=eclT3w",
-  7: "https://worldbankgroup-my.sharepoint.com/:p:/g/personal/blerva_worldbankgroup_org/IQBgodnWXV5UT6K9a9h8kSdrAVXztvz6HpeIl2uhZ7TA9QI?e=gHBzS1",
-  9: "https://worldbankgroup-my.sharepoint.com/:p:/g/personal/blerva_worldbankgroup_org/IQBfw2ifuZeBSqEDZxhSGCpLAZLryytOuMYnzIV7Ew8SwCI?e=TBJdWk",
-  10: "https://worldbankgroup-my.sharepoint.com/:p:/g/personal/blerva_worldbankgroup_org/IQADz7WvkGwdQ4rqoTEqXq2hAeGU4Vm8dY3SuriaWpYsfoE?e=abgWn2",
-  11: "https://worldbankgroup-my.sharepoint.com/:p:/g/personal/blerva_worldbankgroup_org/IQA4-MMcnbATQImoPiEmxSlnAbqbYBdrCqXZ-znQ3l9QAG4?e=VxdKOK",
-  12: "https://worldbankgroup-my.sharepoint.com/:p:/g/personal/blerva_worldbankgroup_org/IQDruKkNqOgOSbAuVtBYNjHFAcYMAVL55HsNbvUJwbdYKrg?e=Na7P9z",
-  13: "https://worldbankgroup-my.sharepoint.com/:p:/g/personal/blerva_worldbankgroup_org/IQBTqHiOX_8zRbEIbAfFDUCLAfj3Avx9JbWzkRBMtzS8O_k?e=PjLWqf",
-  15: "https://worldbankgroup-my.sharepoint.com/:p:/g/personal/blerva_worldbankgroup_org/IQCW5AkJKNmfRah_yTmlu1KoAYfT0DzOzCMK81ZOqaWMBsQ?e=JRQonk",
-  16: "https://worldbankgroup-my.sharepoint.com/:p:/g/personal/blerva_worldbankgroup_org/IQBaYbb2gsAOSK5NMETDkQIdAeHuIvXfqtmKcNAZ8xuoXHY?e=1jTeqc"
+  6: "slides/S06_Implementation_Quality.pdf",
+  7: "slides/S07_Two_Phase_Approach.pdf",
+  9: "slides/S09_Phase_1_Questions.pdf",
+  10: "slides/S10_Data_Sources_and_Methods.pdf",
+  11: "slides/S11_Questions_Data_and_Methods.pdf",
+  12: "slides/S12_Data_Visualization.pdf",
+  13: "slides/S13_Dashboard_Exercise.pdf",
+  15: "slides/S15_Partner_Complementarity.pdf",
+  16: "slides/S16_Workplan_and_Timeline.pdf"
 };
 const MATERIALS = {};
 /* End-of-day checklists, keyed by day number. Each one is printed and handed out at the start of the next day. */

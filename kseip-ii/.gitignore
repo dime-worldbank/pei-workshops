@@ -1,0 +1,2 @@
+# The DIME root .gitignore blocks PDFs. Allow the workshop slide PDFs in this folder.
+!*.pdf
