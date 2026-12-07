@@ -11,11 +11,11 @@ function renderNav(current) {
 
 const linkOr = (url, label) => url
   ? `<a href="${esc(url)}" target="_blank" rel="noopener">${label}</a>`
-  : '<span class="pending">Link to add</span>';
+  : "";
 
 function slidesCell(r) {
   if (r.pause || r.recap || !r.num) return "";
-  if (r.nodeck) return '<span class="pending">No deck yet</span>';
+  if (r.nodeck) return "";
   return linkOr(SLIDES[r.num], "Slides");
 }
 
@@ -25,7 +25,7 @@ function materialsCell(r, d) {
     const prev = d.n - 1;
     return CHECKLISTS[prev]
       ? `<a href="${esc(CHECKLISTS[prev])}" target="_blank" rel="noopener">Day ${prev} checklist</a>`
-      : `<span class="pending">Day ${prev} checklist</span>`;
+      : "";
   }
   if (!r.num) return "";
   return linkOr(MATERIALS[r.num], "Materials");
@@ -58,7 +58,7 @@ function renderDay(d) {
             ? `<li><span class="box" aria-hidden="true"></span><span>${esc(t)}</span></li>`
             : `<li><span class="box" aria-hidden="true"></span><span>${esc(t.text)}<ul class="sub">${t.sub.map(s => `<li>${esc(s)}</li>`).join("")}</ul></span></li>`)
         : outs.map(r => `<li><span class="box" aria-hidden="true"></span><span><b>${r.num}</b> ${esc(r.out)}</span></li>`)).join("")}</ul>
-      <p class="print">${linkOr(CHECKLISTS[d.n], `Printable Day ${d.n} checklist`)}</p>
+      ${CHECKLISTS[d.n] ? `<p class="print">${linkOr(CHECKLISTS[d.n], `Printable Day ${d.n} checklist`)}</p>` : ""}
     </div>
     <div class="pager">
       <a href="#${prev.id}">Previous: ${prev.label}</a>

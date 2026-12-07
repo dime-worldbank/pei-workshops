@@ -27,7 +27,7 @@ layout: null
 
 <main><div class="wrap" id="view"></div></main>
 
-<footer><div class="wrap">Draft for the EIP workshop team. Slides open from the World Bank folder and need a World Bank login. Agenda as of 1 December 2026.</div></footer>
+<footer><div class="wrap">Draft for the EIP workshop team. Agenda as of 1 December 2026.</div></footer>
 
 <script src="agenda.js"></script>
 <script src="app.js"></script>
