@@ -12,20 +12,19 @@ const DAYS = [
       { time: "10:25-10:40", title: "Health break", pause: true },
       { num: 4, time: "10:40-12:10", title: "The MEL of the EIP under KSEIP-II: results framework and MEL plan", content: "Presentation of the validated MEL framework, focused on the results framework and the MEL plan, with a concise summary of agreements and outstanding issues from the validation workshop.", who: "DSD, NDMA and/or NSSF", out: "Common understanding of the validated MEL framework, the implementation context and agency priorities" },
       { time: "12:10-13:10", title: "Lunch", pause: true },
-      { num: 5, time: "13:10-14:40", title: "What has the EIP under KSEIP-I taught us? Lessons from previous impact evaluations and operational research", content: "Lessons from the evidence on the EIP under KSEIP-I: what was studied, what was learned, how evidence was used and what remains unanswered.", who: "WB Task Team", out: "Feedback to validate evidence brief, and a short list of lessons from the EIP under KSEIP-I that should shape Phase 1 questions, with open issues needing further investigation" },
-      { time: "14:40-15:00", title: "Health break", pause: true },
-      { num: 6, time: "15:00-16:00", title: "Measuring implementation quality for economic inclusion programs", content: "PEI's common measurement framework on implementation quality, results from other economic inclusion programs, and differences between program delivery and participant-reported experience.", who: "WB DECDI", out: "Prioritized menu of implementation-quality dimensions relevant to the EIP under KSEIP-II" }
+      { num: 5, time: "13:10-14:40", title: "What has the EIP under KSEIP-I taught us? Lessons from previous impact evaluations and operational research", content: "Lessons from the evidence on the EIP under KSEIP-I: what was studied, what was learned, how evidence was used and what remains unanswered.", who: "WB Task Team", out: "Feedback to validate evidence brief, and a short list of lessons from the EIP under KSEIP-I that should shape Phase 1 questions, with open issues needing further investigation" }
     ] },
   { n: 2, date: "Tuesday 8 December", short: "Tue 8 Dec",
     theme: "Understanding how to measure implementation quality and setting our learning priorities",
     rows: [
       { time: "09:00-09:15", title: "Recap and preview", content: "Day 1 learning", who: "Participant rapporteurs", recap: true },
-      { num: 7, time: "09:15-10:45", title: "The two-phase approach: what Phase 1 can and cannot answer", content: "Overview of 2-phase approach. Objectives and research questions of the process evaluation.", who: "WB DECDI", out: "Shared understanding of the Phase 1 purpose and boundaries, and how this phase will inform and connect with the MEL Framework and the Phase 2 impact evaluation" },
-      { time: "10:45-11:00", title: "Health break", pause: true },
-      { num: 8, time: "11:00-12:30", title: "MEL systems and data landscape: what exists today", content: "Government teams present available systems (ESR, CDMIS, HSNP MIS and NSSF Haba Haba MIS) including dashboards, datasets, key indicators, frequency, unit of observation, access constraints and planned upgrades, linked to the MEL framework.", who: "DSD, NDMA and/or NSSF", out: "Shared inventory of relevant systems, data, tools and ongoing activities, and a first view of where the MEL system can be used or strengthened for Phase 1" },
-      { time: "12:30-13:30", title: "Lunch", pause: true },
-      { time: "13:30-14:30", title: "MEL implementation readiness: what it will take to operationalize the MEL framework", content: "Continuation of Session 8. Building on the systems inventory, discussion of what it will take to put the MEL framework into practice.", who: "DSD, NDMA and/or NSSF", out: "Shared view of what it will take to operationalize the MEL framework, and the main gaps to address" },
-      { num: 9, time: "14:30-16:00", title: "Applied exercise: Phase 1 questions. What do we want to learn?", content: "Parallel facilitated groups for DSD, NDMA, NSSF and, if useful, a cross-cutting partner group. Groups first reflect on what they want to learn from the EIP under KSEIP-II to complement what was learned from the EIP under KSEIP-I.", who: "Groups", out: "Initial list of learning priorities, a gap analysis of what the process evaluation should answer beyond routine monitoring, and agency-specific priority-question matrices", kind: "Group work" }
+      { num: 6, time: "09:15-10:15", title: "Measuring implementation quality for economic inclusion programs", content: "PEI's common measurement framework on implementation quality, results from other economic inclusion programs, and differences between program delivery and participant-reported experience.", who: "WB DECDI", out: "Prioritized menu of implementation-quality dimensions relevant to the EIP under KSEIP-II" },
+      { time: "10:15-10:30", title: "Health break", pause: true },
+      { num: 8, time: "10:30-12:00", title: "MEL systems and data landscape: what exists today", content: "Government teams present available systems (ESR, CDMIS, HSNP MIS and NSSF Haba Haba MIS) including dashboards, datasets, key indicators, frequency, unit of observation, access constraints and planned upgrades, linked to the MEL framework.", who: "DSD, NDMA and/or NSSF", out: "Shared inventory of relevant systems, data, tools and ongoing activities, and a first view of where the MEL system can be used or strengthened for Phase 1" },
+      { time: "12:00-13:00", title: "Lunch", pause: true },
+      { time: "13:00-14:00", title: "MEL implementation readiness: what it will take to operationalize the MEL framework", content: "Continuation of Session 8. Building on the systems inventory, discussion of what it will take to put the MEL framework into practice.", who: "DSD, NDMA and/or NSSF", out: "Shared view of what it will take to operationalize the MEL framework, and the main gaps to address" },
+      { num: 7, time: "14:00-15:00", title: "The two-phase approach: what Phase 1 can and cannot answer", content: "Overview of 2-phase approach. Objectives and research questions of the process evaluation.", who: "WB DECDI", out: "Shared understanding of the Phase 1 purpose and boundaries, and how this phase will inform and connect with the MEL Framework and the Phase 2 impact evaluation" },
+      { num: 9, time: "15:00-16:00", title: "Applied exercise: Phase 1 questions. What do we want to learn?", content: "Parallel facilitated groups for DSD, NDMA, NSSF and, if useful, a cross-cutting partner group. Groups first reflect on what they want to learn from the EIP under KSEIP-II to complement what was learned from the EIP under KSEIP-I.", who: "Groups", out: "Initial list of learning priorities, a gap analysis of what the process evaluation should answer beyond routine monitoring, and agency-specific priority-question matrices", kind: "Group work" }
     ] },
   { n: 3, date: "Wednesday 9 December", short: "Wed 9 Dec",
     theme: "Matching learning priorities with measures and data sources",
@@ -76,14 +75,14 @@ const CHECK_ITEMS = {
   1: [
     "Workshop outputs confirmed.",
     "Validated MEL framework presented, with each agency's priorities written down.",
-    "Short list of lessons from the EIP under KSEIP-I agreed.",
-    "Implementation-quality dimensions relevant to the EIP under KSEIP-II prioritized."
+    "Short list of lessons from the EIP under KSEIP-I agreed."
   ],
   2: [
-    "Phase 1 purpose, boundaries and timeline clear, including how Phase 1 links to the MEL framework and Phase 2. First list of possible Phase 1 questions explored.",
+    "Implementation-quality dimensions relevant to the EIP under KSEIP-II prioritized.",
     "Inventory of ESR, CDMIS, HSNP MIS and NSSF Haba Haba MIS completed: what data each holds, how often it is updated, who owns it, and how it can be accessed.",
     "Location codes (county down to village) and household codes compared across systems, and the need for one common coding system agreed.",
     "Holder of the beneficiary contact information identified, including what the payment service provider keeps.",
+    "Phase 1 purpose, boundaries and timeline clear, including how Phase 1 links to the MEL framework and Phase 2. First list of possible Phase 1 questions explored.",
     "Learning priorities listed for each agency, with a first view of what the process evaluation should answer beyond routine monitoring.",
     "Priority question list drafted by each agency."
   ],
