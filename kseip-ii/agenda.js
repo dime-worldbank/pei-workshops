@@ -15,7 +15,7 @@ const DAYS = [
       { num: 5, time: "13:10-14:40", title: "What has the EIP under KSEIP-I taught us? Lessons from previous impact evaluations and operational research", content: "Lessons from the evidence on the EIP under KSEIP-I: what was studied, what was learned, how evidence was used and what remains unanswered.", who: "WB Task Team", out: "Feedback to validate evidence brief, and a short list of lessons from the EIP under KSEIP-I that should shape Phase 1 questions, with open issues needing further investigation" }
     ] },
   { n: 2, date: "Tuesday 8 December", short: "Tue 8 Dec",
-    theme: "Understanding how to measure implementation quality and setting our learning priorities",
+    theme: "Understanding how to measure implementation quality and what Phase 1 can answer",
     rows: [
       { time: "09:00-09:15", title: "Recap and preview", content: "Day 1 learning", who: "Participant rapporteurs", recap: true },
       { num: 6, time: "09:15-10:15", title: "Measuring implementation quality for economic inclusion programs", content: "PEI's common measurement framework on implementation quality, results from other economic inclusion programs, and differences between program delivery and participant-reported experience.", who: "WB DECDI", out: "Prioritized menu of implementation-quality dimensions relevant to the EIP under KSEIP-II" },
@@ -23,19 +23,19 @@ const DAYS = [
       { num: 8, time: "10:30-12:00", title: "MEL systems and data landscape: what exists today", content: "Government teams present available systems (ESR, CDMIS, HSNP MIS and NSSF Haba Haba MIS) including dashboards, datasets, key indicators, frequency, unit of observation, access constraints and planned upgrades, linked to the MEL framework.", who: "DSD, NDMA and/or NSSF", out: "Shared inventory of relevant systems, data, tools and ongoing activities, and a first view of where the MEL system can be used or strengthened for Phase 1" },
       { time: "12:00-13:00", title: "Lunch", pause: true },
       { time: "13:00-14:00", title: "MEL implementation readiness: what it will take to operationalize the MEL framework", content: "Continuation of Session 8. Building on the systems inventory, discussion of what it will take to put the MEL framework into practice.", who: "DSD, NDMA and/or NSSF", out: "Shared view of what it will take to operationalize the MEL framework, and the main gaps to address" },
-      { num: 7, time: "14:00-15:00", title: "The two-phase approach: what Phase 1 can and cannot answer", content: "Overview of 2-phase approach. Objectives and research questions of the process evaluation.", who: "WB DECDI", out: "Shared understanding of the Phase 1 purpose and boundaries, and how this phase will inform and connect with the MEL Framework and the Phase 2 impact evaluation" },
-      { num: 9, time: "15:00-16:00", title: "Applied exercise: Phase 1 questions. What do we want to learn?", content: "Parallel facilitated groups for DSD, NDMA, NSSF and, if useful, a cross-cutting partner group. Groups first reflect on what they want to learn from the EIP under KSEIP-II to complement what was learned from the EIP under KSEIP-I.", who: "Groups", out: "Initial list of learning priorities, a gap analysis of what the process evaluation should answer beyond routine monitoring, and agency-specific priority-question matrices", kind: "Group work" }
+      { num: 7, time: "14:00-15:00", title: "The two-phase approach: what Phase 1 can and cannot answer", content: "Overview of 2-phase approach. Objectives and research questions of the process evaluation.", who: "WB DECDI", out: "Shared understanding of the Phase 1 purpose and boundaries, and how this phase will inform and connect with the MEL Framework and the Phase 2 impact evaluation" }
     ] },
   { n: 3, date: "Wednesday 9 December", short: "Wed 9 Dec",
-    theme: "Matching learning priorities with measures and data sources",
+    theme: "Setting our learning priorities and matching them with measures and data sources",
     rows: [
       { time: "09:00-09:15", title: "Recap and preview", content: "Day 2 learning", who: "Participant rapporteurs", recap: true },
-      { num: 10, time: "09:15-10:45", title: "Applied exercise: Data sources and methods for the key evaluation questions", content: "Return to the Phase 1 questions agreed on Day 2 and, using a standard matrix, map for each question: outcome, indicator, method, data source, owner and access, plus quality risks and gaps if time allows.", who: "Groups", out: "Initial Phase 1 data map and list of data-access and evidence-review actions", kind: "Group work" },
+      { num: 9, time: "09:15-10:45", title: "Applied exercise: Phase 1 questions. What do we want to learn?", content: "Parallel facilitated groups for DSD, NDMA, NSSF and, if useful, a cross-cutting partner group. Groups first reflect on what they want to learn from the EIP under KSEIP-II to complement what was learned from the EIP under KSEIP-I.", who: "Groups", out: "Initial list of learning priorities, a gap analysis of what the process evaluation should answer beyond routine monitoring, and agency-specific priority-question matrices", kind: "Group work" },
       { time: "10:45-11:00", title: "Health break", pause: true },
-      { num: 11, time: "11:00-12:30", title: "Plenary: Matching Phase 1 questions with data and methods", content: "Groups present their Phase 1 questions from Day 2 alongside the data map from the morning session. The room then compares across groups and agrees a common set of Phase 1 questions, with the data and methods to answer each one.", who: "Room discussion", out: "Agreed way forward for the whole project and for each agency: a shortlist of key evaluation questions, the data sources and methods to answer them, and the main open issues to carry into the workplan", kind: "Plenary" },
+      { num: 10, time: "11:00-12:30", title: "Applied exercise: Data sources and methods for the key evaluation questions", content: "Return to the Phase 1 questions from Session 9 and, using a standard matrix, map for each question: outcome, indicator, method, data source, owner and access, plus quality risks and gaps if time allows.", who: "Groups", out: "Initial Phase 1 data map and list of data-access and evidence-review actions", kind: "Group work" },
       { time: "12:30-13:30", title: "Lunch", pause: true },
-      { num: 12, time: "13:30-14:30", title: "Data visualization and dashboards for MEL", content: "Focused demonstration of visualization principles and practical tools agencies can use to build or specify dashboards (source-system links, indicator definitions, refresh cycles, filters, alerts, access controls, low-code options).", who: "WB DECDI", out: "Shared understanding of feasible dashboard options" },
-      { num: 13, time: "14:30-16:00", title: "Applied exercise: Data analysis, visualization and dashboards", content: "Facilitated groups produce results, and sketch a dashboard or wireframe for a priority management use case.", who: "Groups", out: "Draft dashboard specifications and wireframes", kind: "Group work" }
+      { num: 11, time: "13:30-15:00", title: "Plenary: Matching Phase 1 questions with data and methods", content: "Groups present their Phase 1 questions from Session 9 alongside the data map from the morning session. The room then compares across groups and agrees a common set of Phase 1 questions, with the data and methods to answer each one.", who: "Room discussion", out: "Agreed way forward for the whole project and for each agency: a shortlist of key evaluation questions, the data sources and methods to answer them, and the main open issues to carry into the workplan", kind: "Plenary" },
+      { time: "15:00-15:15", title: "Health break", pause: true },
+      { num: 12, time: "15:15-16:00", title: "Data visualization and dashboards for MEL", content: "Focused demonstration of visualization principles and practical tools agencies can use to build or specify dashboards (source-system links, indicator definitions, refresh cycles, filters, alerts, access controls, low-code options).", who: "WB DECDI", out: "Shared understanding of feasible dashboard options" }
     ] },
   { n: 4, date: "Thursday 10 December", short: "Thu 10 Dec",
     theme: "Finalizing the Phase 1 workplan",
@@ -62,7 +62,6 @@ const SLIDES = {
   10: "slides/S10_Data_Sources_and_Methods.pdf",
   11: "slides/S11_Questions_Data_and_Methods.pdf",
   12: "slides/S12_Data_Visualization.pdf",
-  13: "slides/S13_Dashboard_Exercise.pdf",
   15: "slides/S15_Partner_Complementarity.pdf",
   16: "slides/S16_Workplan_and_Timeline.pdf"
 };
@@ -82,18 +81,17 @@ const CHECK_ITEMS = {
     "Inventory of ESR, CDMIS, HSNP MIS and NSSF Haba Haba MIS completed: what data each holds, how often it is updated, who owns it, and how it can be accessed.",
     "Location codes (county down to village) and household codes compared across systems, and the need for one common coding system agreed.",
     "Holder of the beneficiary contact information identified, including what the payment service provider keeps.",
-    "Phase 1 purpose, boundaries and timeline clear, including how Phase 1 links to the MEL framework and Phase 2. First list of possible Phase 1 questions explored.",
-    "Learning priorities listed for each agency, with a first view of what the process evaluation should answer beyond routine monitoring.",
-    "Priority question list drafted by each agency."
+    "Phase 1 purpose, boundaries and timeline clear, including how Phase 1 links to the MEL framework and Phase 2. First list of possible Phase 1 questions explored."
   ],
   3: [
+    "Learning priorities listed for each agency, with a first view of what the process evaluation should answer beyond routine monitoring.",
+    "Priority question list drafted by each agency.",
     "Phase 1 data map drafted for each priority question: measure, source, owner, frequency, coverage, access and quality risks.",
     "Gaps in current data collection forms noted, with a list of fields to propose.",
     "Data access needs listed for each source.",
     "Shortlist of key Phase 1 questions agreed across agencies, with the data sources and methods to answer each one.",
     "Main open issues to carry into the workplan listed.",
-    "Dashboard options that agencies can realistically build or specify reviewed.",
-    "Draft dashboard specification and wireframe prepared for a list of priority questions."
+    "Dashboard options that agencies can realistically build or specify reviewed."
   ],
   4: [
     "Data collection principles, ethics and data protection reviewed.",
