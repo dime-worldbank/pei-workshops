@@ -41,10 +41,10 @@ const DAYS = [
     theme: "Finalizing the Phase 1 workplan",
     rows: [
       { time: "09:00-09:15", title: "Recap and preview", content: "Day 3 learning", who: "Participant rapporteurs", recap: true },
-      { num: 14, time: "09:15-09:30", title: "Data collection principles", content: "Data collection procedures and best practices, data sharing agreements, ethical considerations.", who: "WB DECDI", out: "Familiarity with the data collection procedures" },
-      { num: 15, time: "09:30-10:30", title: "Plenary: Partner complementarity, roles and responsibilities", content: "Rapid whole-group mapping of relevant ongoing or proposed support, responsibilities, overlaps, gaps and coordination points, with government agencies framing the priorities and partners clarifying their contributions.", who: "Room discussion", out: "Complementarity map and preliminary division of labor", kind: "Plenary" },
+      { num: 13, time: "09:15-10:30", title: "Applied exercise: Data analysis, visualization and dashboards", content: "Facilitated groups produce results, and sketch a dashboard or wireframe for a priority management use case.", who: "Groups", out: "Draft dashboard specifications and wireframes", kind: "Group work" },
       { time: "10:30-10:45", title: "Health break", pause: true },
-      { num: 16, time: "10:45-12:30", title: "Plenary: Phase 1 workplan, timeline and responsibilities", content: "Facilitated work planning using the agreed questions, data-collection workflows and analysis products. Map program milestones, research tasks, instrument preparation, data access, procurement, collection rounds, analysis, review meetings and outputs. Assign an owner and deadline to every task.", who: "Room discussion", out: "Draft Phase 1 workplan, milestone calendar and responsibility matrix", kind: "Plenary" },
+      { num: 14, time: "10:45-11:00", title: "Data collection principles", content: "Data collection procedures and best practices, data sharing agreements, ethical considerations.", who: "WB DECDI", out: "Familiarity with the data collection procedures" },
+      { num: 16, time: "11:00-12:30", title: "Plenary: Phase 1 workplan, timeline and responsibilities", content: "Facilitated work planning using the agreed questions, data-collection workflows and analysis products. Map program milestones, research tasks, instrument preparation, data access, procurement, collection rounds, analysis, review meetings and outputs. Assign an owner and deadline to every task.", who: "Room discussion", out: "Draft Phase 1 workplan, milestone calendar and responsibility matrix", kind: "Plenary" },
       { time: "12:30-13:30", title: "Lunch", pause: true },
       { num: 17, time: "13:30-14:45", title: "Agreement on next steps and closing", content: "Whole-group review of the workplan; confirmation of responsibilities, deadlines, Technical Working Group cadence and concept-note drafting actions; closing remarks.", who: "Government and World Bank", out: "Agreed commitments, owners, deadlines and follow-up process" },
       { time: "14:45-15:00", title: "Health break", pause: true },
@@ -55,17 +55,38 @@ const DAYS = [
 /* Links to add when available. Keys are session numbers, e.g. SLIDES[3] = "https://...". */
 const SLIDES = {
   3: "slides/S03_LEADS.pdf",
-  5: "https://worldbankgroup-my.sharepoint.com/:p:/r/personal/iarevalosanchez_worldbank_org/Documents/Documents/0%20KENYA%20KSEIP/KSEIP%202/EIP2/MEL%20EIP2/Evaluation%20%26%20Learning%20Agenda/Workshop%2026%2012%207-10/Workshop_S5%20Evidence%20brief%20validation.pptx?d=w76561f0decf94e1f8e1a183668c659dd&csf=1&web=1&e=9RCkrE",
+  4: "slides/S04_MEL_Framework.pdf",
+  5: "slides/S05_Evidence_Brief_Validation.pdf",
   6: "slides/S06_Implementation_Quality.pdf",
   7: "slides/S07_Two_Phase_Approach.pdf",
+  8: [
+    { label: "Systems and data landscape", url: "slides/S08_Systems_and_Data_Landscape.pdf" },
+    { label: "NDMA: HSNP MIS", url: "slides/S08_NDMA_HSNP_MIS.pdf" },
+    { label: "NSSF: ER-SIS Haba Haba", url: "slides/S08_NSSF_ER-SIS_Haba_Haba.pdf" }
+  ],
   9: "slides/S09_Phase_1_Questions.pdf",
   10: "slides/S10_Data_Sources_and_Methods.pdf",
   11: "slides/S11_Questions_Data_and_Methods.pdf",
   12: "slides/S12_Data_Visualization.pdf",
-  15: "slides/S15_Partner_Complementarity.pdf",
+  13: "slides/S13_Dashboard_Exercise.pdf",
+  14: "slides/S14_Data_Collection_Principles.pdf",
   16: "slides/S16_Workplan_and_Timeline.pdf"
 };
-const MATERIALS = {};
+const MATERIALS = {
+  5: "slides/S05_EIP_Evidence_Brief.pdf",
+  9: [
+    { label: "MEL indicators: DSD", url: "slides/S09_MEL_Indicators_DSD.pdf" },
+    { label: "MEL indicators: NDMA", url: "slides/S09_MEL_Indicators_NDMA.pdf" },
+    { label: "MEL indicators: NSSF", url: "slides/S09_MEL_Indicators_NSSF.pdf" },
+    { label: "Padlet: Phase 1 questions", url: "https://padlet.com/agoytiarios/phase-1-questions-s0261n5x0d7erb1akhrl" }
+  ],
+  10: [
+    { label: "Padlet: Phase 1 questions to data", url: "https://padlet.com/agoytiarios/phase-1-questions-to-data-s0261nh2oz5o6304krjc" }
+  ],
+  11: [
+    { label: "Research areas handout", url: "slides/S11_Research_Areas.pdf" }
+  ]
+};
 /* End-of-day checklists, keyed by day number. Each one is printed and handed out at the start of the next day. */
 const CHECKLISTS = {};
 /* Checklist items shown on each day's page, keyed by day number.
@@ -81,7 +102,7 @@ const CHECK_ITEMS = {
     "Inventory of ESR, CDMIS, HSNP MIS and NSSF Haba Haba MIS completed: what data each holds, how often it is updated, who owns it, and how it can be accessed.",
     "Location codes (county down to village) and household codes compared across systems, and the need for one common coding system agreed.",
     "Holder of the beneficiary contact information identified, including what the payment service provider keeps.",
-    "Phase 1 purpose, boundaries and timeline clear, including how Phase 1 links to the MEL framework and Phase 2. First list of possible Phase 1 questions explored."
+    "Phase 1 purpose, boundaries and timeline clear, including how Phase 1 links to the MEL framework and Phase 2."
   ],
   3: [
     "Learning priorities listed for each agency, with a first view of what the process evaluation should answer beyond routine monitoring.",
@@ -94,12 +115,12 @@ const CHECK_ITEMS = {
     "Dashboard options that agencies can realistically build or specify reviewed."
   ],
   4: [
+    "Draft dashboard specification and wireframe prepared for a list of priority questions.",
     "Data collection principles, ethics and data protection reviewed.",
     "Data sharing agreement scoped: what it covers, which parties sign (including the payment service provider), and who signs for each.",
     "Regular access to raw data from each agency and the payment service provider agreed.",
     "Common coding system for locations and households agreed, with the agency responsible for maintaining it.",
     "Payment service provider's role in maintaining the beneficiary contact database agreed.",
-    "Complementarity map and preliminary division of labor among partners agreed.",
     { text: "Focal person named for each of these:", sub: [
       "feedback on data quality, and fixing issues",
       "agreeing and adding new fields in data collection forms",

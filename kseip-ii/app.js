@@ -13,10 +13,15 @@ const linkOr = (url, label) => url
   ? `<a href="${esc(url)}" target="_blank" rel="noopener">${label}</a>`
   : "";
 
+/* A SLIDES or MATERIALS entry is either one URL, or a list of { label, url } for several links. */
+const links = (v, label) => Array.isArray(v)
+  ? v.map(x => linkOr(x.url, esc(x.label))).join("<br>")
+  : linkOr(v, label);
+
 function slidesCell(r) {
   if (r.pause || r.recap || !r.num) return "";
   if (r.nodeck) return "";
-  return linkOr(SLIDES[r.num], "Slides");
+  return links(SLIDES[r.num], "Slides");
 }
 
 function materialsCell(r, d) {
@@ -28,7 +33,7 @@ function materialsCell(r, d) {
       : "";
   }
   if (!r.num) return "";
-  return linkOr(MATERIALS[r.num], "Materials");
+  return links(MATERIALS[r.num], "Materials");
 }
 
 function renderDay(d) {
@@ -70,7 +75,7 @@ function renderOverview() {
   return `
     <section>
       <h2>Agenda</h2>
-      <p class="theme">17 sessions over four days. Open a day for times, presenters and slides.</p>
+      <p class="theme">16 sessions over four days. Open a day for times, presenters and slides.</p>
       <div class="glance">${DAYS.map(d => `
         <a class="day" href="#day-${d.n}">
           <div class="d">Day ${d.n}, ${d.date}</div>
