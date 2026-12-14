@@ -121,12 +121,6 @@ const CHECK_ITEMS = {
     "Regular access to raw data from each agency and the payment service provider agreed.",
     "Common coding system for locations and households agreed, with the agency responsible for maintaining it.",
     "Payment service provider's role in maintaining the beneficiary contact database agreed.",
-    { text: "Focal person named for each of these:", sub: [
-      "feedback on data quality, and fixing issues",
-      "agreeing and adding new fields in data collection forms",
-      "notifying when field staff change and need retraining",
-      "notifying serious implementation problems (for example payment failures) and data security breaches"
-    ] },
     "Draft Phase 1 workplan agreed, with the learning agenda timeline, milestones, owners and deadlines.",
     "Technical Working Group meetings set (monthly or every two months), with implementation and data collection updates as standing items.",
     "Next steps, owners and deadlines confirmed, including drafting the concept note."
